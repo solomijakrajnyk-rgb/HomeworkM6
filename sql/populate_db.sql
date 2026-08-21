@@ -1,0 +1,60 @@
+INSERT INTO worker (ID, NAME, BIRTHDAY, LEVEL, SALARY) VALUES
+(1, 'John Smith', '1985-03-12', 'Senior', 7000),
+(2, 'Anna Brown', '1990-07-25', 'Middle', 4500),
+(3, 'Mike Wilson', '1995-01-18', 'Junior', 1800),
+(4, 'Emma Davis', '1998-11-03', 'Trainee', 700),
+(5, 'Robert Miller', '1982-06-20', 'Senior', 8500),
+(6, 'Olivia Taylor', '1993-09-14', 'Middle', 5200),
+(7, 'Daniel Anderson', '1997-04-28', 'Junior', 2200),
+(8, 'Sophia Thomas', '1999-12-10', 'Trainee', 900),
+(9, 'James Jackson', '1988-02-05', 'Senior', 6500),
+(10, 'Isabella White', '1992-08-17', 'Middle', 4800);
+
+INSERT INTO client (ID, NAME) VALUES
+(1, 'Global Tech'),
+(2, 'Bright Solutions'),
+(3, 'Future Systems'),
+(4, 'Digital World'),
+(5, 'Smart Business');
+
+INSERT INTO project (ID, NAME, CLIENT_ID, START_DATE, FINISH_DATE) VALUES
+(1, 'Alpha', 1, '2020-01-01', '2021-06-01'),
+(2, 'Beta', 1, '2021-03-01', '2022-03-01'),
+(3, 'Gamma', 2, '2019-05-01', '2023-05-01'),
+(4, 'Delta', 2, '2022-01-01', '2022-10-01'),
+(5, 'Epsilon', 3, '2020-06-01', '2021-06-01'),
+(6, 'Zeta', 3, '2021-09-01', '2024-01-01'),
+(7, 'Eta', 4, '2023-01-01', '2023-08-01'),
+(8, 'Theta', 4, '2020-02-01', '2022-02-01'),
+(9, 'Iota', 5, '2022-05-01', '2024-05-01'),
+(10, 'Kappa', 5, '2021-01-01', '2025-01-01');
+
+INSERT INTO project_worker (PROJECT_ID, WORKER_ID) VALUES
+(1, 1),
+(1, 3),
+(2, 2),
+(2, 4),
+(2, 7),
+(3, 1),
+(3, 5),
+(3, 6),
+(3, 9),
+(4, 3),
+(4, 8),
+(5, 2),
+(5, 4),
+(6, 5),
+(6, 6),
+(6, 10),
+(7, 7),
+(7, 8),
+(8, 1),
+(8, 2),
+(8, 9),
+(9, 5),
+(9, 7),
+(9, 10),
+(10, 1),
+(10, 5),
+(10, 6),
+(10, 9);
