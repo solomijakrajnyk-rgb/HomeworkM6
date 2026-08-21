@@ -18,6 +18,7 @@ public class App {
         System.out.println(queryService.findYoungestEldestWorkers());
 
         System.out.println("\nProject prices:");
-        System.out.println(queryService.printProjectPrices());
+        System.out.println(queryService.findProjectPrices());
     }
 }
+

@@ -100,7 +100,7 @@ public class DatabaseQueryService {
         return result;
     }
 
-    public List<ProjectPrice> printProjectPrices() {
+public List<ProjectPrice> findProjectPrices() {
         String sql = readSqlFile("../sql/print_project_prices.sql");
         List<ProjectPrice> result = new ArrayList<>();
 
